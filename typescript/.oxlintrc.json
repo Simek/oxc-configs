@@ -39,7 +39,9 @@
         "vars": "all",
         "ignoreRestSiblings": true,
         "caughtErrors": "all",
-        "caughtErrorsIgnorePattern": "^_"
+        "caughtErrorsIgnorePattern": "^_",
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_"
       }
     ],
     "no-useless-call": "error",
