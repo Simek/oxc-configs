@@ -25,13 +25,13 @@
     "picocolors": "^1.1.1"
   },
   "devDependencies": {
-    "@pobammer-ts/small-rules": "^3.13.2",
-    "@types/bun": "^1.4.5",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "@pobammer-ts/small-rules": "^3.14.0",
+    "@types/bun": "^1.5.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "oxlint-plugin-golden": "^0.1.2",
-    "oxlint-tsgolint": "^7.0.2009",
-    "typescript": "^7.0.2"
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "bun": ">=1.4"

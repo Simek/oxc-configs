@@ -81,7 +81,13 @@ async function main() {
           value: Template.JavaScript,
           label: 'JavaScript',
         },
-      ],
+      ].map(({ value, label }) => ({
+        value,
+        label,
+        hint: PLUGINS.filter(plugin => plugin.templates.includes(value))
+          .map(plugin => plugin.name)
+          .join(', '),
+      })),
       showInstructions: false,
     });
 
